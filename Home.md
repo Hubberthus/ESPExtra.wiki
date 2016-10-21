@@ -1,9 +1,15 @@
-Please follow this link for the official ESP8266 Arduino wiki:
+*Please follow this link for the ESP8266 Arduino core github page:*
+[https://github.com/esp8266/Arduino](https://github.com/esp8266/Arduino)
+
+*Please follow this link for the ESP8266 wiki:*
 [https://github.com/esp8266/esp8266-wiki/wiki](https://github.com/esp8266/esp8266-wiki/wiki)
 
 # About the ESPExtra
-It is based on the ESP8266-12 wifi module with two MCP23S17s and an MCP3008 IC, providing 32 digial GPIOs, 9 analog inputs, and 3 native (ESP) GPIOs primarly acting as SPI CS pins.
+It is based on the ESP8266-12 WiFi module with two MCP23S17s and an MCP3008 IC, providing 32 digial GPIOs, 9 analog inputs, and 3 native (ESP) GPIOs primarly acting as SPI CS pins.
 The general idea behind this project is to have an ESP8266-based module with many general IO pins, and optionally extra SPI connections.
+
+*You can access the source for it on the "espextra" branch here:*
+[https://github.com/Hubberthus/ESPExtra/tree/espextra](https://github.com/Hubberthus/ESPExtra/tree/espextra)
 
 Pros:
 * 32 digital GPIO pins, each can be set individually as output/input/input-pullup, with interrupt callbacks for inputs
