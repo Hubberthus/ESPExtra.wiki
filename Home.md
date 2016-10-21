@@ -19,7 +19,7 @@ Pros:
 * The SPI ICs are fast, can be used for general applications
 
 Cons:
-* SPI is fast, but the biggest drawback is the usage of many pins. The MCP23S17 also using an interrupt pin reduces the number of free GPIOs on ESP to 3, and one of these is output only.
+* SPI is fast, but the biggest drawback is the usage of many pins. The MCP23S17 also using an interrupt pin reduces the number of free GPIOs on ESP to 3.
 * Deciding to use the SPI pins on the ESP kicks out hardware I2C and UART. For this for example an SPI to UART adapter can be a solution, but that will take away a CS pin from the ESP
 * Since SPI is kind of "forced" this way, the 3 remaining GPIOs on the ESP are meant to be used as CS pins. You can't use a GPIO on the MCP23S17 as CS pin, because changing that pin requires SPI communication, causing a conflict.
 * And finally, handling the SPI communication with possible interrupts at any time makes it a difficult thing to handle
