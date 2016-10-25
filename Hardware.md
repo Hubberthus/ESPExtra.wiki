@@ -20,5 +20,7 @@ Schematic:
 [[https://github.com/Hubberthus/ESPExtra/blob/espextra/variants/espextra/ESPExtra-0.1.png]]
 
 Eagle sources:
+
 [[https://github.com/Hubberthus/ESPExtra/blob/espextra/variants/espextra/ESPExtra-0.1.sch]]
+
 [[https://github.com/Hubberthus/ESPExtra/blob/espextra/variants/espextra/ESPExtra-0.1.brd]]
