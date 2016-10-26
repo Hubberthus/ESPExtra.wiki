@@ -8,7 +8,7 @@ Parts used:
 * NodeMCU V1.0
 * MCP23S17 (2 pcs)
 * MCP3008
-* 4k7 resistor (2 pcs)
+* 4k7 resistor
 * 910 resistor
 * 470 resistor
 * diode
