@@ -36,6 +36,7 @@ Example:
 ### analogWrite(pin, value)
 
 **Expanded GPIO pins only!**
+
 Sets the pin to output mode, and activates PWM for it.
 Value can be in range: 0 - 255
 
