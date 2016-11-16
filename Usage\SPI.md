@@ -11,12 +11,12 @@ Because of these, SPI transfers should be done in small and fast bursts, avoidin
 Multiple devices can use multiple setups (speed, order, etc.). Before every transaction the setup should be done. Otherwise communication could fail.
 
 So a transaction should always look like:
-1. Save interrupt state and disable them.
-2. Setup the parameters.
-3. Open the CS line.
-4. Do the SPI read/write, wait until it is done. If a read was done, save the result.
-5. Close the CS line.
-6. Restore interrupt state.
+* Save interrupt state and disable them.
+* Setup the parameters.
+* Open the CS line.
+* Do the SPI read/write, wait until it is done. If a read was done, save the result.
+* Close the CS line.
+* Restore interrupt state.
 
 Most of the SPI libraries use these steps, except the interrupt part, and maybe the setup. Which is good if you have only one device on the line, but SPI was not designed for that.
 
