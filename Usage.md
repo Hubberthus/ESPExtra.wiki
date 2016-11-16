@@ -1,5 +1,3 @@
-# Basic usage
-
 The ESPExtra is integrated into the Arduino core, expanded functionalities can be easily accessed through standard Arduino functions. For example "digitalWrite(LED_BUILTIN, HIGH)" will work as expected.
 
 **Important! Use the following constants instead of pin numbers:**
