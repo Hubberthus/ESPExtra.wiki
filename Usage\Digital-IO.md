@@ -1,11 +1,11 @@
-32 digital GPIOs are available through the GPIO expansion. They can be accessed via the D0 - D31 constants.
+32 digital I/O pins are available through the expansion. They can be accessed via the D0 - D31 constants.
 
 _Note: D0 is the builtin LED, so it is the same as LED_BUILTIN and BUILTIN_LED constants._
 
 These use the SPI GPIO expander ICs, so the access to them uses up more time than the ESP's native pins.
 If you need more speed, CS_0 (or SDA), CS_1 (or SCL) and CS_2 can be used as native digital I/O pins, if you don't need them for SPI or I2C.
 
-## Available commands for expanded GPIO pins
+## Available commands for expanded digital I/O pins
 
 ### pinMode(pin, mode)
 
@@ -35,7 +35,7 @@ Example:
 
 ### analogWrite(pin, value)
 
-**Expanded GPIO pins only!**
+**Expanded I/O pins only!**
 
 Sets the pin to output mode, and activates PWM for it.
 Value can be in range: 0 - 255
