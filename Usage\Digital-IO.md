@@ -1,6 +1,6 @@
 32 digital GPIOs are available through the GPIO expansion. They can be accessed via the D0 - D31 constants.
 
-_Note: D0 is the builtin LED, so is the same as LED_BUILTIN and BUILTIN_LED constants._
+_Note: D0 is the builtin LED, so it is the same as LED_BUILTIN and BUILTIN_LED constants._
 
 These use the SPI GPIO expander ICs, so the access to them uses up more time than the ESP's native pins.
 If you need more speed, CS_0 (or SDA), CS_1 (or SCL) and CS_2 can be used as native digital I/O pins, if you don't need them for SPI or I2C.
