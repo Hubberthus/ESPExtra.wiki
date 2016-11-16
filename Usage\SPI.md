@@ -23,21 +23,22 @@ Most of the SPI libraries use these steps, except the interrupt part, and maybe 
 Please ensure that the library you use for your device does these steps correctly.
 
 For example, with the internal SPI library the following is good:
-`#include <SPI.h>
 
-SPISettings settings = SPISettings(100000, MSBFIRST, SPI_MODE0);
-
-void setup() {
-  pinMode(CS_0, OUTPUT);
-  digitalWrite(CS_0, HIGH);
-}
-
-void loop() {
-  SPI.beginTransaction(settings);
-  digitalWrite(CS_0, LOW);
-  SPI.write(42);
-  digitalWrite(CS_0, HIGH);
-  SPI.endTransaction();
-}`
+    #include <SPI.h>
+    
+    SPISettings settings = SPISettings(100000, MSBFIRST, SPI_MODE0);
+    
+    void setup() {
+      pinMode(CS_0, OUTPUT);
+      digitalWrite(CS_0, HIGH);
+    }
+    
+    void loop() {
+      SPI.beginTransaction(settings);
+      digitalWrite(CS_0, LOW);
+      SPI.write(42);
+      digitalWrite(CS_0, HIGH);
+      SPI.endTransaction();
+    }
 
 _Note: There is no need for 'SPI.begin()' and 'SPI.end()'. They can be used, but have no actual effect. The SPI library included does the setup and interrupt handling with its 'transaction' functions._
