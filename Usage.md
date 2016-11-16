@@ -3,7 +3,7 @@
 The ESPExtra is integrated into the Arduino core, most expanded functionalities can be used through standard Arduino functions. For example "digitalWrite(LED_BUILTIN, HIGH)" will work as expected.
 
 **Important! Use the following constants instead of pin numbers:**
-* D0 - D31 when accessing digital I/O pins,
+* D0 - D31 when accessing digital I/O pins, (LED_BUILTIN/BUILTIN_LED is D0)
 * A0 - A8 for the analog input pins,
 * MISO + MOSI + SCK + CS_0/CS_1/CS_2 for SPI,
 * SDA + SCL for I2C (These pins are actually the same as CS_0 and CS_1, respectively!)
