@@ -21,14 +21,14 @@ Example:
 
 ### digitalRead(pin)
 
-Returns HIGH or LOW, if the pin is set to input mode.
+Returns HIGH or LOW, according to the pin's value.
 
 Example:
 `Serial.println(digitalRead(D16));`
 
 ### digitalWrite(pin, value)
 
-Sets the pin to HIGH or LOW, if the pin is set to output mode.
+Sets the pin to HIGH or LOW, if the pin is set to output mode. If used on an input pin, it will enable/disable the internal pullup resistor, according to the value. (HIGH=enable, LOW=disable)
 
 Example:
 `digitalWrite(D5, LOW);`
