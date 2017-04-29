@@ -25,6 +25,3 @@ Cons:
 * Since SPI is kind of "forced" this way, the 3 remaining GPIOs on the ESP are meant to be used as CS pins. You can't use a GPIO on the MCP23S17 as CS pin, because changing that pin requires SPI communication, causing a conflict.
 
 All-in-all, this project looks like not-the-greatest-idea-of-the-world. And not just because ESP32 has more pins to begin with, and more speed, memory, Bluetooth, etc... But if you look at the cons above, there is a lot to do to get this right.
-
-I intend to do something similar for the ESP32 module as well, having even more possibilities, but before I can make that happen, ESPExtra is a very good starting point. Especially when I have a really good base for the Arduino environment.
-I am very grateful to everybody who contributed to that!
